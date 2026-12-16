@@ -1,0 +1,256 @@
+{
+  "dataset": {
+    "rows": 768,
+    "markers": 157,
+    "recovered": 722,
+    "class_balance": {
+      "0": 500,
+      "1": 268
+    }
+  },
+  "config": {
+    "seed": 177,
+    "splits": [
+      "74/26",
+      "64/36"
+    ],
+    "threads": 1,
+    "search": {
+      "folds": 5,
+      "n_iter": 30,
+      "scoring": "f2"
+    }
+  },
+  "scores": {
+    "64/36|rf|baseline": {
+      "f2": 0.5919661733615222,
+      "recall": 0.5773195876288659,
+      "precision": 0.6588235294117647,
+      "f1": 0.6153846153846154,
+      "roc_auc": 0.8245131729667812,
+      "pr_auc": 0.657774652908302,
+      "accuracy": 0.7472924187725631,
+      "balanced_acc": 0.7081042382588774
+    },
+    "64/36|rf|tuned": {
+      "f2": 0.7171314741035857,
+      "recall": 0.7422680412371134,
+      "precision": 0.631578947368421,
+      "f1": 0.6824644549763034,
+      "roc_auc": 0.83184421534937,
+      "pr_auc": 0.6865313151652579,
+      "accuracy": 0.7581227436823105,
+      "balanced_acc": 0.75446735395189
+    },
+    "64/36|xgb|baseline": {
+      "f2": 0.6,
+      "recall": 0.5876288659793815,
+      "precision": 0.6551724137931034,
+      "f1": 0.6195652173913043,
+      "roc_auc": 0.7998854524627721,
+      "pr_auc": 0.627445220532293,
+      "accuracy": 0.7472924187725631,
+      "balanced_acc": 0.7104810996563574
+    },
+    "64/36|xgb|tuned": {
+      "f2": 0.6079664570230608,
+      "recall": 0.5979381443298969,
+      "precision": 0.651685393258427,
+      "f1": 0.6236559139784946,
+      "roc_auc": 0.8268613974799541,
+      "pr_auc": 0.6846864406350317,
+      "accuracy": 0.7472924187725631,
+      "balanced_acc": 0.7128579610538373
+    },
+    "74/26|rf|baseline": {
+      "f2": 0.6268221574344023,
+      "recall": 0.6142857142857143,
+      "precision": 0.6825396825396826,
+      "f1": 0.6466165413533834,
+      "roc_auc": 0.8123626373626373,
+      "pr_auc": 0.645797954567966,
+      "accuracy": 0.765,
+      "balanced_acc": 0.7302197802197803
+    },
+    "74/26|rf|tuned": {
+      "f2": 0.726027397260274,
+      "recall": 0.7571428571428571,
+      "precision": 0.6235294117647059,
+      "f1": 0.6838709677419355,
+      "roc_auc": 0.8307692307692307,
+      "pr_auc": 0.6898895268700771,
+      "accuracy": 0.755,
+      "balanced_acc": 0.7554945054945055
+    },
+    "74/26|xgb|baseline": {
+      "f2": 0.6428571428571429,
+      "recall": 0.6428571428571429,
+      "precision": 0.6428571428571429,
+      "f1": 0.6428571428571429,
+      "roc_auc": 0.7957142857142858,
+      "pr_auc": 0.6575964466430002,
+      "accuracy": 0.75,
+      "balanced_acc": 0.7252747252747254
+    },
+    "74/26|xgb|tuned": {
+      "f2": 0.6069364161849711,
+      "recall": 0.6,
+      "precision": 0.6363636363636364,
+      "f1": 0.6176470588235294,
+      "roc_auc": 0.811978021978022,
+      "pr_auc": 0.7157127062678189,
+      "accuracy": 0.74,
+      "balanced_acc": 0.7076923076923076
+    }
+  },
+  "best_params": {
+    "74/26|rf": {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5,
+      "min_samples_split": 8,
+      "n_estimators": 297
+    },
+    "74/26|xgb": {
+      "colsample_bytree": 0.6039328997782609,
+      "gamma": 2.100869470011721,
+      "learning_rate": 0.17673948478216606,
+      "max_depth": 9,
+      "min_child_weight": 3,
+      "n_estimators": 255,
+      "reg_lambda": 0.25137640160750524,
+      "subsample": 0.762317978642918
+    },
+    "64/36|rf": {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 5,
+      "min_samples_split": 8,
+      "n_estimators": 297
+    },
+    "64/36|xgb": {
+      "colsample_bytree": 0.8947230703692468,
+      "gamma": 0.2665395511309204,
+      "learning_rate": 0.0441434996739195,
+      "max_depth": 4,
+      "min_child_weight": 3,
+      "n_estimators": 130,
+      "reg_lambda": 0.014427421505444786,
+      "subsample": 0.8898942893906698
+    }
+  },
+  "cv_best_f2": {
+    "74/26|rf": 0.71593970784375,
+    "74/26|xgb": 0.6069456040350584,
+    "64/36|rf": 0.6995156597156962,
+    "64/36|xgb": 0.6163313169448139
+  },
+  "confusion": {
+    "74/26|rf": [
+      [
+        98,
+        32
+      ],
+      [
+        17,
+        53
+      ]
+    ],
+    "74/26|xgb": [
+      [
+        106,
+        24
+      ],
+      [
+        28,
+        42
+      ]
+    ],
+    "64/36|rf": [
+      [
+        138,
+        42
+      ],
+      [
+        25,
+        72
+      ]
+    ],
+    "64/36|xgb": [
+      [
+        149,
+        31
+      ],
+      [
+        39,
+        58
+      ]
+    ]
+  },
+  "top_features": {
+    "74/26|rf": {
+      "Glucose": 0.4109,
+      "BMI": 0.2027,
+      "Age": 0.1261,
+      "DiabetesPedigreeFunction": 0.0709,
+      "Pregnancies": 0.0596,
+      "Insulin": 0.0451,
+      "BloodPressure": 0.0387,
+      "SkinThickness": 0.0315,
+      "Insulin_flag": 0.0096,
+      "SkinThickness_flag": 0.0047
+    },
+    "74/26|xgb": {
+      "Insulin_flag": 0.1597999930381775,
+      "Glucose": 0.1527000069618225,
+      "BMI": 0.11429999768733978,
+      "Age": 0.09920000284910202,
+      "SkinThickness_flag": 0.08659999817609787,
+      "Insulin": 0.08309999853372574,
+      "Pregnancies": 0.08179999887943268,
+      "DiabetesPedigreeFunction": 0.07840000092983246,
+      "SkinThickness": 0.07739999890327454,
+      "BloodPressure": 0.06679999828338623
+    },
+    "64/36|rf": {
+      "Glucose": 0.4159,
+      "BMI": 0.2173,
+      "Age": 0.1073,
+      "DiabetesPedigreeFunction": 0.0678,
+      "Insulin": 0.0553,
+      "Pregnancies": 0.0535,
+      "BloodPressure": 0.0395,
+      "SkinThickness": 0.0321,
+      "SkinThickness_flag": 0.0062,
+      "Insulin_flag": 0.005
+    },
+    "64/36|xgb": {
+      "Glucose": 0.25029999017715454,
+      "BMI": 0.12280000001192093,
+      "Age": 0.09480000287294388,
+      "Pregnancies": 0.08990000188350677,
+      "DiabetesPedigreeFunction": 0.08860000222921371,
+      "Insulin": 0.07850000262260437,
+      "Insulin_flag": 0.07119999825954437,
+      "BloodPressure": 0.07010000199079514,
+      "SkinThickness_flag": 0.06830000132322311,
+      "SkinThickness": 0.06560000032186508
+    }
+  },
+  "best_overall": {
+    "split": "74/26",
+    "model": "rf",
+    "f2": 0.726027397260274
+  },
+  "charts": [
+    "01_class_balance.png",
+    "02_boxen_by_outcome.png",
+    "03_pearson_heatmap.png",
+    "04_missing_before_after.png",
+    "05_learning_curves.png",
+    "06_confusion_grids.png",
+    "07_top_features.png"
+  ]
+}
